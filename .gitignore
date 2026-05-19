@@ -1,0 +1,25 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+build/
+dist/
+
+# Env files (keep .env.example tracked)
+.env
+.env.local
+.env.*.local
+
+# Runtime persistence file -- regenerated on every cold start
+blockchain.json
+blockchain.json.tmp
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
